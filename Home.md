@@ -1,0 +1,20 @@
+Welcome to the music_analysis_cluster wiki!
+主要推荐的聚类参数：调式：0.65；和声：0.25；旋律：0.1。聚类切分阈值：0.1。
+次要推荐参数：
+<table>
+    <tr>
+        <td>调式</td> 
+        <td>和声</td> 
+        <td>旋律</td> 
+   </tr>
+    <tr>
+  		<td>行2列1</td> 
+        <td>行2列2</td> 
+        <td>行2列3</td> 
+    </tr>
+    <tr>
+        <td>行3列1</td> 
+        <td>行3列2</td> 
+        <td>行3列3</td> 
+    </tr>
+</table>

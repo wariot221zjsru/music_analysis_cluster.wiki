@@ -28,6 +28,6 @@ Welcome to the music_analysis_cluster wiki!
     </tr>
 </table>
 
-这个表里第一行的参数，会切得很碎。
+这个表里第一行的参数，会切得较碎。
 
 旋律曲级聚合方式我说不定，两个选择都试试看。

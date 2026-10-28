@@ -18,5 +18,8 @@ Welcome to the music_analysis_cluster wiki!
         <td>0.65</td> 
         <td>0.3</td> 
         <td>0.05</td> 
+        <td>0.1</td>
     </tr>
 </table>
+
+旋律曲级聚合方式我说不定，两个选择都试试看。

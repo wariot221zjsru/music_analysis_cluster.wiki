@@ -9,9 +9,9 @@ Welcome to the music_analysis_cluster wiki!
         <td>聚类切分阈值</td> 
    </tr>
     <tr>
-  		<td>行2列1</td> 
-        <td>行2列2</td> 
-        <td>行2列3</td> 
+  		<td>0.6</td> 
+        <td>0.25</td> 
+        <td>0.15</td> 
     </tr>
     <tr>
         <td>行3列1</td> 

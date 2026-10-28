@@ -6,6 +6,7 @@ Welcome to the music_analysis_cluster wiki!
         <td>调式</td> 
         <td>和声</td> 
         <td>旋律</td> 
+        <td>聚类切分阈值</td> 
    </tr>
     <tr>
   		<td>行2列1</td> 

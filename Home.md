@@ -12,6 +12,7 @@ Welcome to the music_analysis_cluster wiki!
   		<td>0.6</td> 
         <td>0.25</td> 
         <td>0.15</td> 
+        <td>0.1</td>
     </tr>
     <tr>
         <td>行3列1</td> 

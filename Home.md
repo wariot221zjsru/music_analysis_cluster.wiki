@@ -15,8 +15,8 @@ Welcome to the music_analysis_cluster wiki!
         <td>0.1</td>
     </tr>
     <tr>
-        <td>行3列1</td> 
-        <td>行3列2</td> 
-        <td>行3列3</td> 
+        <td>0.65</td> 
+        <td>0.3</td> 
+        <td>0.05</td> 
     </tr>
 </table>

@@ -14,14 +14,12 @@ Welcome to the music_analysis_cluster wiki!
         <td>0.15</td> 
         <td>0.1</td>
     </tr>
-
     <tr>
         <td>0.6</td> 
         <td>0.35</td> 
         <td>0.05</td> 
         <td>0.1</td>
     </tr>
-
     <tr>
         <td>0.65</td> 
         <td>0.3</td> 
